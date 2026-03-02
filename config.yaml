@@ -1,0 +1,39 @@
+# CSV Analyzer Configuration File
+# Edit this file to customize default settings
+
+general:
+  default_output_dir: exports
+  default_visualization_dir: visualizations
+  auto_save_logs: true
+  log_level: INFO
+
+data_loading:
+  encoding: utf-8
+  delimiter: ','
+  skip_rows: 0
+  max_rows: null
+
+cleaning:
+  default_method: drop
+  imputation_strategy: mean
+  remove_duplicates: false
+
+analysis:
+  outlier_method: iqr
+  correlation_threshold: 0.7
+  statistical_significance: 0.05
+
+visualization:
+  style: whitegrid
+  figure_size:
+    - 12
+    - 8
+  dpi: 300
+  color_palette: Set2
+  save_format: png
+
+export:
+  default_format: csv
+  excel_engine: xlsxwriter
+  json_orient: records
+  include_index: false

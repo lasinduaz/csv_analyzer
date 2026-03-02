@@ -205,3 +205,29 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+test.py
+mother_name.cvs
+.env
+
+# Project-specific ignores
+# Output directories
+logs/
+exports/
+visualizations/
+output/
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+*.json
+
+# Analysis reports
+analysis_report*.txt
+analysis_report*.html
+report*.html
+
+# Configuration overrides (keep default config.yaml)
+config_local.yaml
+config_custom.yaml
